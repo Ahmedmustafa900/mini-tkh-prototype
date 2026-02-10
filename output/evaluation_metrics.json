@@ -1,0 +1,560 @@
+{
+  "per_paper": [
+    {
+      "entity": {
+        "overall": {
+          "TP": 8,
+          "FP": 4,
+          "FN": 2,
+          "Precision": 0.6667,
+          "Recall": 0.8,
+          "F1": 0.7273
+        },
+        "per_type": {
+          "Claim": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 2,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Method": {
+            "TP": 8,
+            "FP": 4,
+            "FN": 0,
+            "Precision": 0.6667,
+            "Recall": 1.0,
+            "F1": 0.8
+          }
+        }
+      },
+      "relationship": {
+        "overall": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 4,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "per_type": {
+          "DEFINES": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 2,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "INCLUDES": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 2,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          }
+        }
+      }
+    },
+    {
+      "entity": {
+        "overall": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 7,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "per_type": {
+          "Claim": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Dataset": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Method": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 3,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Metric": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Problem": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          }
+        }
+      },
+      "relationship": {
+        "overall": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 4,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "per_type": {
+          "ACHIEVES": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "ADDRESSES": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "EVALUATED_ON": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "PERFORMS": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          }
+        }
+      }
+    },
+    {
+      "entity": {
+        "overall": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 9,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "per_type": {
+          "Dataset": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Method": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 5,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Metric": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Problem": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 2,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          }
+        }
+      },
+      "relationship": {
+        "overall": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "per_type": {
+          "ACHIEVES": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "EVALUATES": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "PART_OF": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          }
+        }
+      }
+    },
+    {
+      "entity": {
+        "overall": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 5,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "per_type": {
+          "Claim": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Dataset": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Method": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Metric": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Problem": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          }
+        }
+      },
+      "relationship": {
+        "overall": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "per_type": {
+          "ACHIEVES": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "ADDRESSES": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "EVALUATED_ON": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          }
+        }
+      }
+    },
+    {
+      "entity": {
+        "overall": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 6,
+          "Precision": 1.0,
+          "Recall": 0.1429,
+          "F1": 0.25
+        },
+        "per_type": {
+          "Claim": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Dataset": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Method": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 1.0,
+            "Recall": 0.5,
+            "F1": 0.6667
+          },
+          "Metric": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 2,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "Problem": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          }
+        }
+      },
+      "relationship": {
+        "overall": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "per_type": {
+          "ADDRESSES": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "EVALUATED_ON": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          },
+          "REPORTS_METRIC": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0
+          }
+        }
+      }
+    }
+  ],
+  "aggregated": {
+    "entity": {
+      "micro_overall": {
+        "TP": 9,
+        "FP": 4,
+        "FN": 29,
+        "Precision": 0.6923,
+        "Recall": 0.2368,
+        "F1": 0.3529
+      },
+      "per_type": {
+        "Claim": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 5,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "Dataset": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 4,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "Method": {
+          "TP": 9,
+          "FP": 4,
+          "FN": 10,
+          "Precision": 0.6923,
+          "Recall": 0.4737,
+          "F1": 0.5625
+        },
+        "Metric": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 5,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "Problem": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 5,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        }
+      }
+    },
+    "relationship": {
+      "micro_overall": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 17,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1": 0.0
+      },
+      "per_type": {
+        "ACHIEVES": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "ADDRESSES": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "DEFINES": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "EVALUATED_ON": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "EVALUATES": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "INCLUDES": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "PART_OF": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "PERFORMS": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        },
+        "REPORTS_METRIC": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "F1": 0.0
+        }
+      }
+    }
+  }
+}

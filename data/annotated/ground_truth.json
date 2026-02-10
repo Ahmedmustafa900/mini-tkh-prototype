@@ -1,0 +1,102 @@
+[
+  {
+    "paper_id": "paper_001",
+    "title": "Knowledge Graph Construction Survey",
+    "abstract": "The paper surveys the state of the art in constructing knowledge graphs (KGs), focusing on methods that integrate information from diverse structured and unstructured sources into a unified semantic graph. It begins by discussing the main graph data models used for KGs (such as RDF and property graphs) and the essential role that an ontology plays in defining concepts, entity types, and relationships within a KG.",
+    "entities": [
+      {"id": "e1", "text": "knowledge graphs", "type": "Method", "span": [52, 68]},
+      {"id": "e2", "text": "KGs", "type": "Method", "span": [69, 72]},
+      {"id": "e3", "text": "methods that integrate information from diverse structured and unstructured sources", "type": "Method", "span": [87, 152]},
+      {"id": "e4", "text": "unified semantic graph", "type": "Method", "span": [161, 182]},
+      {"id": "e5", "text": "graph data models", "type": "Method", "span": [214, 231]},
+      {"id": "e6", "text": "RDF", "type": "Method", "span": [241, 244]},
+      {"id": "e7", "text": "property graphs", "type": "Method", "span": [249, 264]},
+      {"id": "e8", "text": "ontology", "type": "Method", "span": [291, 300]},
+      {"id": "e9", "text": "entity types", "type": "Claim", "span": [319, 331]},
+      {"id": "e10", "text": "relationships", "type": "Claim", "span": [336, 349]}
+    ],
+    "relationships": [
+      {"subject_id": "e5", "object_id": "e6", "type": "INCLUDES"},
+      {"subject_id": "e5", "object_id": "e7", "type": "INCLUDES"},
+      {"subject_id": "e8", "object_id": "e9", "type": "DEFINES"},
+      {"subject_id": "e8", "object_id": "e10", "type": "DEFINES"}
+    ]
+  },
+  {
+    "paper_id": "paper_002",
+    "title": "Neural Relation Extraction for Knowledge Graphs",
+    "abstract": "We propose a neural network method for relation extraction from text. The problem of scaling to large corpora is addressed by distant supervision. Our approach is evaluated on the NYT dataset and achieves an F1 score of 0.72. We claim that attention over entity pairs improves recall.",
+    "entities": [
+      {"id": "e1", "text": "neural network method", "type": "Method", "span": [21, 42]},
+      {"id": "e2", "text": "relation extraction", "type": "Method", "span": [46, 65]},
+      {"id": "e3", "text": "The problem of scaling to large corpora", "type": "Problem", "span": [67, 102]},
+      {"id": "e4", "text": "distant supervision", "type": "Method", "span": [120, 139]},
+      {"id": "e5", "text": "NYT dataset", "type": "Dataset", "span": [163, 174]},
+      {"id": "e6", "text": "F1 score of 0.72", "type": "Metric", "span": [185, 200]},
+      {"id": "e7", "text": "attention over entity pairs improves recall", "type": "Claim", "span": [218, 258]}
+    ],
+    "relationships": [
+      {"subject_id": "e1", "object_id": "e2", "type": "PERFORMS"},
+      {"subject_id": "e4", "object_id": "e3", "type": "ADDRESSES"},
+      {"subject_id": "e1", "object_id": "e5", "type": "EVALUATED_ON"},
+      {"subject_id": "e1", "object_id": "e6", "type": "ACHIEVES"}
+    ]
+  },
+  {
+    "paper_id": "paper_003",
+    "title": "Benchmarking Entity Linking Systems",
+    "abstract": "Entity linking remains a challenging problem in NLP. We introduce a new benchmark dataset called AIDA-CoNLL and compare three methods: graph-based, embedding-based, and hybrid. The problem of name variation is most impactful. Results show that the hybrid method achieves the best F1 of 0.89 on our dataset.",
+    "entities": [
+      {"id": "e1", "text": "Entity linking", "type": "Method", "span": [0, 15]},
+      {"id": "e2", "text": "challenging problem in NLP", "type": "Problem", "span": [27, 53]},
+      {"id": "e3", "text": "AIDA-CoNLL", "type": "Dataset", "span": [77, 87]},
+      {"id": "e4", "text": "graph-based", "type": "Method", "span": [105, 117]},
+      {"id": "e5", "text": "embedding-based", "type": "Method", "span": [119, 134]},
+      {"id": "e6", "text": "hybrid", "type": "Method", "span": [136, 142]},
+      {"id": "e7", "text": "name variation", "type": "Problem", "span": [157, 171]},
+      {"id": "e8", "text": "hybrid method", "type": "Method", "span": [198, 211]},
+      {"id": "e9", "text": "F1 of 0.89", "type": "Metric", "span": [224, 234]}
+    ],
+    "relationships": [
+      {"subject_id": "e3", "object_id": "e2", "type": "EVALUATES"},
+      {"subject_id": "e8", "object_id": "e9", "type": "ACHIEVES"},
+      {"subject_id": "e7", "object_id": "e2", "type": "PART_OF"}
+    ]
+  },
+  {
+    "paper_id": "paper_004",
+    "title": "Low-Resource Named Entity Recognition",
+    "abstract": "We address the problem of limited training data for NER in under-resourced languages. Our method uses cross-lingual transfer and achieves 0.65 F1 on the WikiANN dataset. The key claim is that alignment of token representations boosts performance.",
+    "entities": [
+      {"id": "e1", "text": "limited training data for NER in under-resourced languages", "type": "Problem", "span": [22, 72]},
+      {"id": "e2", "text": "cross-lingual transfer", "type": "Method", "span": [87, 108]},
+      {"id": "e3", "text": "0.65 F1", "type": "Metric", "span": [119, 126]},
+      {"id": "e4", "text": "WikiANN dataset", "type": "Dataset", "span": [130, 144]},
+      {"id": "e5", "text": "alignment of token representations boosts performance", "type": "Claim", "span": [157, 205]}
+    ],
+    "relationships": [
+      {"subject_id": "e2", "object_id": "e1", "type": "ADDRESSES"},
+      {"subject_id": "e2", "object_id": "e4", "type": "EVALUATED_ON"},
+      {"subject_id": "e2", "object_id": "e3", "type": "ACHIEVES"}
+    ]
+  },
+  {
+    "paper_id": "paper_005",
+    "title": "Temporal Knowledge Graph Completion",
+    "abstract": "Knowledge graph completion is the problem of predicting missing facts. We propose a temporal embedding method and evaluate on the ICEWS dataset. Our metric of interest is MRR; we achieve 0.42. We claim that modeling time improves link prediction.",
+    "entities": [
+      {"id": "e1", "text": "Knowledge graph completion", "type": "Method", "span": [0, 25]},
+      {"id": "e2", "text": "predicting missing facts", "type": "Problem", "span": [45, 68]},
+      {"id": "e3", "text": "temporal embedding method", "type": "Method", "span": [77, 101]},
+      {"id": "e4", "text": "ICEWS dataset", "type": "Dataset", "span": [121, 134]},
+      {"id": "e5", "text": "MRR", "type": "Metric", "span": [149, 152]},
+      {"id": "e6", "text": "0.42", "type": "Metric", "span": [167, 171]},
+      {"id": "e7", "text": "modeling time improves link prediction", "type": "Claim", "span": [181, 218]}
+    ],
+    "relationships": [
+      {"subject_id": "e1", "object_id": "e2", "type": "ADDRESSES"},
+      {"subject_id": "e3", "object_id": "e4", "type": "EVALUATED_ON"},
+      {"subject_id": "e3", "object_id": "e5", "type": "REPORTS_METRIC"}
+    ]
+  }
+]

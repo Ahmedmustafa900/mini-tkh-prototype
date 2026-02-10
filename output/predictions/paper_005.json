@@ -1,0 +1,72 @@
+{
+  "paper_id": "paper_005",
+  "title": "Temporal Knowledge Graph Completion",
+  "abstract": "Knowledge graph completion is the problem of predicting missing facts. We propose a temporal embedding method and evaluate on the ICEWS dataset. Our metric of interest is MRR; we achieve 0.42. We claim that modeling time improves link prediction.",
+  "entities": [
+    {
+      "id": "e1",
+      "text": "Knowledge graph",
+      "type": "Method",
+      "span": [
+        0,
+        15
+      ]
+    },
+    {
+      "id": "e2",
+      "text": "Knowledge graph completion",
+      "type": "Method",
+      "span": [
+        0,
+        26
+      ]
+    },
+    {
+      "id": "e3",
+      "text": "predicting missing facts",
+      "type": "Problem",
+      "span": [
+        45,
+        69
+      ]
+    },
+    {
+      "id": "e4",
+      "text": "temporal embedding method",
+      "type": "Method",
+      "span": [
+        84,
+        109
+      ]
+    },
+    {
+      "id": "e5",
+      "text": "ICEWS dataset",
+      "type": "Dataset",
+      "span": [
+        130,
+        143
+      ]
+    },
+    {
+      "id": "e6",
+      "text": "MRR",
+      "type": "Metric",
+      "span": [
+        171,
+        174
+      ]
+    },
+    {
+      "id": "e7",
+      "text": "modeling time improves link prediction",
+      "type": "Method",
+      "span": [
+        207,
+        245
+      ]
+    }
+  ],
+  "relationships": [],
+  "raw_output": "Here is a sample JSON response for the task:\n\n{\n  \"entities\": [\n    {\n      \"id\": \"e1\",\n      \"text\": \"Knowledge graph completion is the problem of predicting missing facts. We propose a temporal embedding method and evaluate on the ICEWS dataset. Our metric of interest is MRR; we achieve 0.42. We claim that modeling time improves link prediction.\",\n      \"type\": \"Method\",\n      \"span\": [10, 20]\n    }\n  ]\n}"
+}

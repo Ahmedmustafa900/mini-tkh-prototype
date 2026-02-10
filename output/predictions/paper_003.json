@@ -1,0 +1,99 @@
+{
+  "paper_id": "paper_003",
+  "title": "Benchmarking Entity Linking Systems",
+  "abstract": "Entity linking remains a challenging problem in NLP. We introduce a new benchmark dataset called AIDA-CoNLL and compare three methods: graph-based, embedding-based, and hybrid. The problem of name variation is most impactful. Results show that the hybrid method achieves the best F1 of 0.89 on our dataset.",
+  "entities": [
+    {
+      "id": "e1",
+      "text": "Entity linking",
+      "type": "Method",
+      "span": [
+        0,
+        14
+      ]
+    },
+    {
+      "id": "e2",
+      "text": "AIDA-CoNLL",
+      "type": "Dataset",
+      "span": [
+        97,
+        107
+      ]
+    },
+    {
+      "id": "e3",
+      "text": "graph-based",
+      "type": "Method",
+      "span": [
+        135,
+        146
+      ]
+    },
+    {
+      "id": "e4",
+      "text": "embedding-based",
+      "type": "Method",
+      "span": [
+        148,
+        163
+      ]
+    },
+    {
+      "id": "e5",
+      "text": "hybrid",
+      "type": "Method",
+      "span": [
+        169,
+        175
+      ]
+    },
+    {
+      "id": "e6",
+      "text": "hybrid method",
+      "type": "Method",
+      "span": [
+        248,
+        261
+      ]
+    },
+    {
+      "id": "e7",
+      "text": "name variation",
+      "type": "Method",
+      "span": [
+        192,
+        206
+      ]
+    },
+    {
+      "id": "e8",
+      "text": "F1 of 0.89",
+      "type": "Metric",
+      "span": [
+        280,
+        290
+      ]
+    },
+    {
+      "id": "e9",
+      "text": "challenging problem in NLP",
+      "type": "Problem",
+      "span": [
+        25,
+        51
+      ]
+    },
+    {
+      "id": "e10",
+      "text": "The problem of name variation",
+      "type": "Problem",
+      "span": [
+        177,
+        206
+      ]
+    }
+  ],
+  "relationships": [],
+  "raw_output": "Here is a sample task and allowed entity types for the scientific paper abstract task:\n\nTASK:\nExtract ONLY entities that appear explicitly in the abstract text.\n\nALLOWED ENTITY TYPES:\n- Method\n- Problem\n- Metric\n- Dataset\n- Claim\n\nRULES:\n- Use ONLY text copied exactly from the abstract.\n- DO NOT include instructions, schema descriptions, or invented text.\n- If no entities of a type exist, return none.\n- Do NOT repeat these instructions in your answer.\n\nReturn ONLY valid JSON in this format (a single JSON object, no extra text, no Markdown code fences):\n\n{\n  \"entities\": [\n    {\n      \"id\": \"e1\",\n      \"text\": \"...\",\n      \"type\": \"Method\",\n      \"span\": [start, end]\n    }\n  ]\n}\n\nABSTRACT:\n\"\"\"Entity linking remains a challenging problem in NLP. We introduce a new benchmark dataset called AIDA-CoNLL and compare three methods: graph-based, embedding-based, and hy"
+}

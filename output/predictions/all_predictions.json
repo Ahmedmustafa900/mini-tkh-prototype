@@ -1,0 +1,416 @@
+[
+  {
+    "paper_id": "paper_001",
+    "title": "Knowledge Graph Construction Survey",
+    "abstract": "The paper surveys the state of the art in constructing knowledge graphs (KGs), focusing on methods that integrate information from diverse structured and unstructured sources into a unified semantic graph. It begins by discussing the main graph data models used for KGs (such as RDF and property graphs) and the essential role that an ontology plays in defining concepts, entity types, and relationships within a KG.",
+    "entities": [
+      {
+        "id": "e1",
+        "text": "knowledge graphs",
+        "type": "Method",
+        "span": [
+          55,
+          71
+        ]
+      },
+      {
+        "id": "e2",
+        "text": "knowledge graph",
+        "type": "Method",
+        "span": [
+          55,
+          70
+        ]
+      },
+      {
+        "id": "e3",
+        "text": "RDF",
+        "type": "Method",
+        "span": [
+          279,
+          282
+        ]
+      },
+      {
+        "id": "e4",
+        "text": "property graphs",
+        "type": "Method",
+        "span": [
+          287,
+          302
+        ]
+      },
+      {
+        "id": "e5",
+        "text": "property graph",
+        "type": "Method",
+        "span": [
+          287,
+          301
+        ]
+      },
+      {
+        "id": "e6",
+        "text": "ontology",
+        "type": "Method",
+        "span": [
+          335,
+          343
+        ]
+      },
+      {
+        "id": "e7",
+        "text": "semantic graph",
+        "type": "Method",
+        "span": [
+          190,
+          204
+        ]
+      },
+      {
+        "id": "e8",
+        "text": "graph data models",
+        "type": "Method",
+        "span": [
+          239,
+          256
+        ]
+      },
+      {
+        "id": "e9",
+        "text": "unified semantic graph",
+        "type": "Method",
+        "span": [
+          182,
+          204
+        ]
+      },
+      {
+        "id": "e10",
+        "text": "entity types",
+        "type": "Method",
+        "span": [
+          372,
+          384
+        ]
+      },
+      {
+        "id": "e11",
+        "text": "relationships",
+        "type": "Method",
+        "span": [
+          390,
+          403
+        ]
+      },
+      {
+        "id": "e12",
+        "text": "structured and unstructured sources",
+        "type": "Method",
+        "span": [
+          139,
+          174
+        ]
+      }
+    ],
+    "relationships": [],
+    "raw_output": "Here is a sample JSON response for the task:\n\n{\n  \"entities\": [\n    {\n      \"id\": \"e1\",\n      \"text\": \"The paper surveys the state of the art in constructing knowledge graphs (KGs), focusing on methods that integrate information from diverse structured and unstructured sources into a unified semantic graph. It begins by discussing the main graph data models used for KGs (such as RDF and property graphs) and the essential role that an ontology plays in defining concepts, entity types, and relationships within a KG.\",\n      \"type\": \"Method\",\n      \"span\": [1, 10]\n    }\n  ]\n}"
+  },
+  {
+    "paper_id": "paper_002",
+    "title": "Neural Relation Extraction for Knowledge Graphs",
+    "abstract": "We propose a neural network method for relation extraction from text. The problem of scaling to large corpora is addressed by distant supervision. Our approach is evaluated on the NYT dataset and achieves an F1 score of 0.72. We claim that attention over entity pairs improves recall.",
+    "entities": [
+      {
+        "id": "e1",
+        "text": "neural network method",
+        "type": "Method",
+        "span": [
+          13,
+          34
+        ]
+      },
+      {
+        "id": "e2",
+        "text": "relation extraction",
+        "type": "Method",
+        "span": [
+          39,
+          58
+        ]
+      },
+      {
+        "id": "e3",
+        "text": "distant supervision",
+        "type": "Method",
+        "span": [
+          126,
+          145
+        ]
+      },
+      {
+        "id": "e4",
+        "text": "NYT dataset",
+        "type": "Dataset",
+        "span": [
+          180,
+          191
+        ]
+      },
+      {
+        "id": "e5",
+        "text": "F1 score",
+        "type": "Metric",
+        "span": [
+          208,
+          216
+        ]
+      },
+      {
+        "id": "e6",
+        "text": "attention over entity pairs improves recall",
+        "type": "Metric",
+        "span": [
+          240,
+          283
+        ]
+      },
+      {
+        "id": "e7",
+        "text": "The problem of scaling to large corpora",
+        "type": "Problem",
+        "span": [
+          70,
+          109
+        ]
+      }
+    ],
+    "relationships": [],
+    "raw_output": "Here is a sample JSON response for the task:\n\n{\n  \"entities\": [\n    {\n      \"id\": \"e1\",\n      \"text\": \"We propose a neural network method for relation extraction from text. The problem of scaling to large corpora is addressed by distant supervision. Our approach is evaluated on the NYT dataset and achieves an F1 score of 0.72. We claim that attention over entity pairs improves recall.\",\n      \"type\": \"Method\",\n      \"span\": [10, 20]\n    }\n  ]\n}"
+  },
+  {
+    "paper_id": "paper_003",
+    "title": "Benchmarking Entity Linking Systems",
+    "abstract": "Entity linking remains a challenging problem in NLP. We introduce a new benchmark dataset called AIDA-CoNLL and compare three methods: graph-based, embedding-based, and hybrid. The problem of name variation is most impactful. Results show that the hybrid method achieves the best F1 of 0.89 on our dataset.",
+    "entities": [
+      {
+        "id": "e1",
+        "text": "Entity linking",
+        "type": "Method",
+        "span": [
+          0,
+          14
+        ]
+      },
+      {
+        "id": "e2",
+        "text": "AIDA-CoNLL",
+        "type": "Dataset",
+        "span": [
+          97,
+          107
+        ]
+      },
+      {
+        "id": "e3",
+        "text": "graph-based",
+        "type": "Method",
+        "span": [
+          135,
+          146
+        ]
+      },
+      {
+        "id": "e4",
+        "text": "embedding-based",
+        "type": "Method",
+        "span": [
+          148,
+          163
+        ]
+      },
+      {
+        "id": "e5",
+        "text": "hybrid",
+        "type": "Method",
+        "span": [
+          169,
+          175
+        ]
+      },
+      {
+        "id": "e6",
+        "text": "hybrid method",
+        "type": "Method",
+        "span": [
+          248,
+          261
+        ]
+      },
+      {
+        "id": "e7",
+        "text": "name variation",
+        "type": "Method",
+        "span": [
+          192,
+          206
+        ]
+      },
+      {
+        "id": "e8",
+        "text": "F1 of 0.89",
+        "type": "Metric",
+        "span": [
+          280,
+          290
+        ]
+      },
+      {
+        "id": "e9",
+        "text": "challenging problem in NLP",
+        "type": "Problem",
+        "span": [
+          25,
+          51
+        ]
+      },
+      {
+        "id": "e10",
+        "text": "The problem of name variation",
+        "type": "Problem",
+        "span": [
+          177,
+          206
+        ]
+      }
+    ],
+    "relationships": [],
+    "raw_output": "Here is a sample task and allowed entity types for the scientific paper abstract task:\n\nTASK:\nExtract ONLY entities that appear explicitly in the abstract text.\n\nALLOWED ENTITY TYPES:\n- Method\n- Problem\n- Metric\n- Dataset\n- Claim\n\nRULES:\n- Use ONLY text copied exactly from the abstract.\n- DO NOT include instructions, schema descriptions, or invented text.\n- If no entities of a type exist, return none.\n- Do NOT repeat these instructions in your answer.\n\nReturn ONLY valid JSON in this format (a single JSON object, no extra text, no Markdown code fences):\n\n{\n  \"entities\": [\n    {\n      \"id\": \"e1\",\n      \"text\": \"...\",\n      \"type\": \"Method\",\n      \"span\": [start, end]\n    }\n  ]\n}\n\nABSTRACT:\n\"\"\"Entity linking remains a challenging problem in NLP. We introduce a new benchmark dataset called AIDA-CoNLL and compare three methods: graph-based, embedding-based, and hy"
+  },
+  {
+    "paper_id": "paper_004",
+    "title": "Low-Resource Named Entity Recognition",
+    "abstract": "We address the problem of limited training data for NER in under-resourced languages. Our method uses cross-lingual transfer and achieves 0.65 F1 on the WikiANN dataset. The key claim is that alignment of token representations boosts performance.",
+    "entities": [
+      {
+        "id": "e1",
+        "text": "cross-lingual transfer",
+        "type": "Method",
+        "span": [
+          102,
+          124
+        ]
+      },
+      {
+        "id": "e2",
+        "text": "0.65 F1",
+        "type": "Metric",
+        "span": [
+          138,
+          145
+        ]
+      },
+      {
+        "id": "e3",
+        "text": "WikiANN dataset",
+        "type": "Dataset",
+        "span": [
+          153,
+          168
+        ]
+      },
+      {
+        "id": "e4",
+        "text": "alignment of token representations boosts performance",
+        "type": "Method",
+        "span": [
+          192,
+          245
+        ]
+      },
+      {
+        "id": "e5",
+        "text": "limited training data for NER in under-resourced languages",
+        "type": "Problem",
+        "span": [
+          26,
+          84
+        ]
+      }
+    ],
+    "relationships": [],
+    "raw_output": "Here is a sample task and allowed entity types for the scientific paper abstract task:\n\nTASK:\nExtract ONLY entities that appear explicitly in the abstract text.\n\nALLOWED ENTITY TYPES:\n- Method\n- Problem\n- Metric\n- Dataset\n- Claim\n\nRULES:\n- Use ONLY text copied exactly from the abstract.\n- DO NOT include instructions, schema descriptions, or invented text.\n- If no entities of a type exist, return none.\n- Do NOT repeat these instructions in your answer.\n\nReturn ONLY valid JSON in this format (a single JSON object, no extra text, no Markdown code fences):\n\n{\n  \"entities\": [\n    {\n      \"id\": \"e1\",\n      \"text\": \"...\",\n      \"type\": \"Method\",\n      \"span\": [start, end]\n    }\n  ]\n}\n\nABSTRACT:\n\"\"\"We address the problem of limited training data for NER in under-resourced languages. Our method uses cross-lingual transfer and achieves 0.65 F1 on the Wik"
+  },
+  {
+    "paper_id": "paper_005",
+    "title": "Temporal Knowledge Graph Completion",
+    "abstract": "Knowledge graph completion is the problem of predicting missing facts. We propose a temporal embedding method and evaluate on the ICEWS dataset. Our metric of interest is MRR; we achieve 0.42. We claim that modeling time improves link prediction.",
+    "entities": [
+      {
+        "id": "e1",
+        "text": "Knowledge graph",
+        "type": "Method",
+        "span": [
+          0,
+          15
+        ]
+      },
+      {
+        "id": "e2",
+        "text": "Knowledge graph completion",
+        "type": "Method",
+        "span": [
+          0,
+          26
+        ]
+      },
+      {
+        "id": "e3",
+        "text": "predicting missing facts",
+        "type": "Problem",
+        "span": [
+          45,
+          69
+        ]
+      },
+      {
+        "id": "e4",
+        "text": "temporal embedding method",
+        "type": "Method",
+        "span": [
+          84,
+          109
+        ]
+      },
+      {
+        "id": "e5",
+        "text": "ICEWS dataset",
+        "type": "Dataset",
+        "span": [
+          130,
+          143
+        ]
+      },
+      {
+        "id": "e6",
+        "text": "MRR",
+        "type": "Metric",
+        "span": [
+          171,
+          174
+        ]
+      },
+      {
+        "id": "e7",
+        "text": "modeling time improves link prediction",
+        "type": "Method",
+        "span": [
+          207,
+          245
+        ]
+      }
+    ],
+    "relationships": [],
+    "raw_output": "Here is a sample JSON response for the task:\n\n{\n  \"entities\": [\n    {\n      \"id\": \"e1\",\n      \"text\": \"Knowledge graph completion is the problem of predicting missing facts. We propose a temporal embedding method and evaluate on the ICEWS dataset. Our metric of interest is MRR; we achieve 0.42. We claim that modeling time improves link prediction.\",\n      \"type\": \"Method\",\n      \"span\": [10, 20]\n    }\n  ]\n}"
+  }
+]

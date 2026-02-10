@@ -1,0 +1,72 @@
+{
+  "paper_id": "paper_002",
+  "title": "Neural Relation Extraction for Knowledge Graphs",
+  "abstract": "We propose a neural network method for relation extraction from text. The problem of scaling to large corpora is addressed by distant supervision. Our approach is evaluated on the NYT dataset and achieves an F1 score of 0.72. We claim that attention over entity pairs improves recall.",
+  "entities": [
+    {
+      "id": "e1",
+      "text": "neural network method",
+      "type": "Method",
+      "span": [
+        13,
+        34
+      ]
+    },
+    {
+      "id": "e2",
+      "text": "relation extraction",
+      "type": "Method",
+      "span": [
+        39,
+        58
+      ]
+    },
+    {
+      "id": "e3",
+      "text": "distant supervision",
+      "type": "Method",
+      "span": [
+        126,
+        145
+      ]
+    },
+    {
+      "id": "e4",
+      "text": "NYT dataset",
+      "type": "Dataset",
+      "span": [
+        180,
+        191
+      ]
+    },
+    {
+      "id": "e5",
+      "text": "F1 score",
+      "type": "Metric",
+      "span": [
+        208,
+        216
+      ]
+    },
+    {
+      "id": "e6",
+      "text": "attention over entity pairs improves recall",
+      "type": "Metric",
+      "span": [
+        240,
+        283
+      ]
+    },
+    {
+      "id": "e7",
+      "text": "The problem of scaling to large corpora",
+      "type": "Problem",
+      "span": [
+        70,
+        109
+      ]
+    }
+  ],
+  "relationships": [],
+  "raw_output": "Here is a sample JSON response for the task:\n\n{\n  \"entities\": [\n    {\n      \"id\": \"e1\",\n      \"text\": \"We propose a neural network method for relation extraction from text. The problem of scaling to large corpora is addressed by distant supervision. Our approach is evaluated on the NYT dataset and achieves an F1 score of 0.72. We claim that attention over entity pairs improves recall.\",\n      \"type\": \"Method\",\n      \"span\": [10, 20]\n    }\n  ]\n}"
+}

@@ -1,0 +1,117 @@
+{
+  "paper_id": "example_paper_001",
+  "title": "Example Paper",
+  "abstract": "The paper surveys the state of the art in constructing knowledge graphs (KGs), focusing on methods that integrate information from diverse structured and unstructured sources into a unified semantic graph. It begins by discussing the main graph data models used for KGs (such as RDF and property graphs) and the essential role that an ontology plays in defining concepts, entity types, and relationships within a KG.  \n",
+  "entities": [
+    {
+      "id": "e1",
+      "text": "knowledge graphs",
+      "type": "Method",
+      "span": [
+        55,
+        71
+      ]
+    },
+    {
+      "id": "e2",
+      "text": "knowledge graph",
+      "type": "Method",
+      "span": [
+        55,
+        70
+      ]
+    },
+    {
+      "id": "e3",
+      "text": "RDF",
+      "type": "Method",
+      "span": [
+        279,
+        282
+      ]
+    },
+    {
+      "id": "e4",
+      "text": "property graphs",
+      "type": "Method",
+      "span": [
+        287,
+        302
+      ]
+    },
+    {
+      "id": "e5",
+      "text": "property graph",
+      "type": "Method",
+      "span": [
+        287,
+        301
+      ]
+    },
+    {
+      "id": "e6",
+      "text": "ontology",
+      "type": "Method",
+      "span": [
+        335,
+        343
+      ]
+    },
+    {
+      "id": "e7",
+      "text": "semantic graph",
+      "type": "Method",
+      "span": [
+        190,
+        204
+      ]
+    },
+    {
+      "id": "e8",
+      "text": "graph data models",
+      "type": "Method",
+      "span": [
+        239,
+        256
+      ]
+    },
+    {
+      "id": "e9",
+      "text": "unified semantic graph",
+      "type": "Method",
+      "span": [
+        182,
+        204
+      ]
+    },
+    {
+      "id": "e10",
+      "text": "entity types",
+      "type": "Method",
+      "span": [
+        372,
+        384
+      ]
+    },
+    {
+      "id": "e11",
+      "text": "relationships",
+      "type": "Method",
+      "span": [
+        390,
+        403
+      ]
+    },
+    {
+      "id": "e12",
+      "text": "structured and unstructured sources",
+      "type": "Method",
+      "span": [
+        139,
+        174
+      ]
+    }
+  ],
+  "relationships": [],
+  "raw_output": "Here is a sample task and allowed entity types for the scientific paper abstract extraction assistant:\n\nTASK:\nExtract ONLY entities that appear explicitly in the abstract text.\n\nALLOWED ENTITY TYPES:\n- Method\n- Problem\n- Metric\n- Dataset\n- Claim\n\nRULES:\n- Use ONLY text copied exactly from the abstract.\n- DO NOT include instructions, schema descriptions, or invented text.\n- If no entities of a type exist, return none.\n- Do NOT repeat these instructions in your answer.\n\nReturn ONLY valid JSON in this format (a single JSON object, no extra text, no Markdown code fences):\n\n{\n  \"entities\": [\n    {\n      \"id\": \"e1\",\n      \"text\": \"...\",\n      \"type\": \"Method\",\n      \"span\": [start, end]\n    }\n  ]\n}\n\nABSTRACT:\n\"\"\"The paper surveys the state of the art in constructing knowledge graphs (KGs), focusing on methods that integrate information from diverse structured and unstructured sources into a un"
+}
